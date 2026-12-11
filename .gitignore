@@ -1,0 +1,15 @@
+_cli/
+node_modules/
+**/node_modules/
+**/.astro/
+**/dist/
+**/data.db*
+**/uploads/
+wp-out/
+seed-jp-100.json
+sample-wp.xml
+.DS_Store
+.env
+.env.*
+**/.env
+**/.env.*

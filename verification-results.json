@@ -1,0 +1,270 @@
+{
+  "versions": {
+    "node": "v22.24.0",
+    "emdash": "1.7.1",
+    "astro": "7.5.0",
+    "react": "19.2.4"
+  },
+  "seed100PostsMs": 1865,
+  "dbSizeBytes": 2101248,
+  "serverStartupMs": 847,
+  "pages": {
+    "home": {
+      "status": 200,
+      "finalPath": "/",
+      "htmlRaw": 21404,
+      "htmlGzip": 4469,
+      "externalJsCount": 1,
+      "externalJsRaw": 6689,
+      "externalJsGzip": 1915,
+      "inlineScriptCount": 5,
+      "inlineScriptRaw": 2051,
+      "jsFiles": [
+        {
+          "file": "_astro/LiveSearch.astro_astro_type_script_index_0_lang.DE32hJpl.js",
+          "raw": 6689,
+          "gzip": 1915
+        }
+      ]
+    },
+    "post": {
+      "status": 200,
+      "finalPath": "/posts/jp-article-001",
+      "htmlRaw": 32925,
+      "htmlGzip": 8038,
+      "externalJsCount": 1,
+      "externalJsRaw": 6689,
+      "externalJsGzip": 1915,
+      "inlineScriptCount": 7,
+      "inlineScriptRaw": 4839,
+      "jsFiles": [
+        {
+          "file": "_astro/LiveSearch.astro_astro_type_script_index_0_lang.DE32hJpl.js",
+          "raw": 6689,
+          "gzip": 1915
+        }
+      ]
+    },
+    "adminSetup": {
+      "status": 200,
+      "finalPath": "/_emdash/admin/setup",
+      "htmlRaw": 334501,
+      "htmlGzip": 80768,
+      "externalJsCount": 13,
+      "externalJsRaw": 9844937,
+      "externalJsGzip": 2514924,
+      "inlineScriptCount": 3,
+      "inlineScriptRaw": 5665,
+      "jsFiles": [
+        {
+          "file": "_astro/PluginRegistry.DOXJQUwz.js",
+          "raw": 3667622,
+          "gzip": 1107574
+        },
+        {
+          "file": "_astro/client.A8EDhwT0.js",
+          "raw": 2022,
+          "gzip": 999
+        },
+        {
+          "file": "_astro/dist.CNpTm_oF.js",
+          "raw": 5339,
+          "gzip": 2165
+        },
+        {
+          "file": "_astro/dist.C2igJ-tO.js",
+          "raw": 2662,
+          "gzip": 1323
+        },
+        {
+          "file": "_astro/react-dom.BH9qtNIU.js",
+          "raw": 11730,
+          "gzip": 4195
+        },
+        {
+          "file": "_astro/index.es.CDDvUI1m.js",
+          "raw": 5075078,
+          "gzip": 1060493
+        },
+        {
+          "file": "_astro/en-US.BfVYve2-.js",
+          "raw": 20240,
+          "gzip": 5834
+        },
+        {
+          "file": "_astro/lib.6VJanXP0.js",
+          "raw": 725513,
+          "gzip": 225182
+        },
+        {
+          "file": "_astro/html-block.DYpr3hkl.js",
+          "raw": 3006,
+          "gzip": 1525
+        },
+        {
+          "file": "_astro/dist.Reb4C-lA.js",
+          "raw": 127458,
+          "gzip": 40260
+        },
+        {
+          "file": "_astro/UserAvatar-0YxSgI_i.i2qdciVq.js",
+          "raw": 5883,
+          "gzip": 2532
+        },
+        {
+          "file": "_astro/client.DAo6s5vN.js",
+          "raw": 178137,
+          "gzip": 55557
+        },
+        {
+          "file": "_astro/listing-policy.3u4M_UJ2.js",
+          "raw": 20247,
+          "gzip": 7285
+        }
+      ]
+    }
+  },
+  "latencies": {
+    "home": {
+      "runs": 100,
+      "p50Ms": 2.8,
+      "p95Ms": 4.1,
+      "minMs": 2.3,
+      "maxMs": 5.62
+    },
+    "post": {
+      "runs": 100,
+      "p50Ms": 4.72,
+      "p95Ms": 6.61,
+      "minMs": 3.65,
+      "maxMs": 7.03
+    },
+    "searchAscii": {
+      "runs": 100,
+      "p50Ms": 2.85,
+      "p95Ms": 4.24,
+      "minMs": 2.08,
+      "maxMs": 4.61
+    },
+    "searchTrigramJp": {
+      "runs": 100,
+      "p50Ms": 3.05,
+      "p95Ms": 4.53,
+      "minMs": 2.29,
+      "maxMs": 5.49
+    }
+  },
+  "mcpCheck": {
+    "getStatus": 401,
+    "getBody": "{\"success\":false,\"error\":{\"code\":\"NOT_AUTHENTICATED\",\"message\":\"Not authenticated\"}}",
+    "postStatus": 401,
+    "postBody": "{\"success\":false,\"error\":{\"code\":\"NOT_AUTHENTICATED\",\"message\":\"Not authenticated\"}}"
+  },
+  "fts": {
+    "oldFtsSql": "CREATE VIRTUAL TABLE \"_emdash_fts_posts\" USING fts5(\n\t\t\t\tid UNINDEXED, locale UNINDEXED, title, content,\n\t\t\t\ttokenize='porter unicode61'\n\t\t\t)",
+    "newFtsSql": "CREATE VIRTUAL TABLE \"_emdash_fts_posts\" USING fts5(id UNINDEXED, locale UNINDEXED, title, content, tokenize='trigram')",
+    "defaultSearch": {
+      "EmDash": {
+        "status": 200,
+        "countText": "10 results",
+        "matchedLinks": 10
+      },
+      "クラウド移行": {
+        "status": 200,
+        "countText": "0 results",
+        "matchedLinks": 0
+      },
+      "権限設計": {
+        "status": 200,
+        "countText": "0 results",
+        "matchedLinks": 0
+      },
+      "検索": {
+        "status": 200,
+        "countText": "0 results",
+        "matchedLinks": 0
+      }
+    },
+    "trigramSearch": {
+      "EmDash": {
+        "status": 200,
+        "countText": "10 results",
+        "matchedLinks": 10
+      },
+      "クラウド移行": {
+        "status": 200,
+        "countText": "10 results",
+        "matchedLinks": 10
+      },
+      "権限設計": {
+        "status": 200,
+        "countText": "10 results",
+        "matchedLinks": 10
+      },
+      "検索": {
+        "status": 200,
+        "countText": "0 results",
+        "matchedLinks": 0
+      },
+      "日本語": {
+        "status": 200,
+        "countText": "Top 30 results",
+        "matchedLinks": 30
+      }
+    }
+  },
+  "wpImport": {
+    "prepare": {
+      "success": true,
+      "phase": "prepare",
+      "dryRun": false,
+      "summary": {
+        "errors": 0,
+        "postsAnalyzed": 1
+      },
+      "files": [
+        {
+          "path": "/work/wp-out/migration-config.json",
+          "action": "created"
+        },
+        {
+          "path": "/work/wp-out/suggested-live.config.ts",
+          "action": "created"
+        }
+      ],
+      "errors": [],
+      "nextSteps": [
+        "Review and edit: /work/wp-out/migration-config.json",
+        "Review suggested config: /work/wp-out/suggested-live.config.ts",
+        "Run: emdash import wordpress /work/sample-wp.xml -o /work/wp-out --execute"
+      ]
+    },
+    "execute": {
+      "success": true,
+      "phase": "execute",
+      "dryRun": false,
+      "summary": {
+        "postsImported": 1,
+        "postsSkipped": 0,
+        "mediaDownloaded": 0,
+        "mediaSkipped": 0,
+        "errors": 0
+      },
+      "files": [
+        {
+          "path": "/work/wp-out/posts/wp-migration-test.json",
+          "action": "created"
+        },
+        {
+          "path": "/work/wp-out/_redirects.json",
+          "action": "created"
+        }
+      ],
+      "errors": [],
+      "nextSteps": [
+        "Review the converted files in: /work/wp-out",
+        "Progress saved to: /work/wp-out/.wp-migration-progress.json"
+      ]
+    }
+  }
+}
